@@ -1,11 +1,50 @@
 # 2026-11-29 · «یه کلیپ خام، پنج جور ادیت» (new P13 «one item, many ways» + P1 result first)
 
-**Status:** script only, not built. There is no Gemini key in this session (`GEMINI_API_KEY` is unset), so per the routine the voice and video wait until Shahin provides one.
+**Video:** `output/shahcutt-2026-11-29-styles.mp4`
+- 41.4 s, 1080×1920.
+- Cover: the frame at 1.7 s (the five cards fanned on the pedestal, the red starburst, the hook text), `output/shahcutt-2026-11-29-styles-cover.png`.
 
-**Build notes (for when the voice exists):**
-- The engine needs a new `style` beat: the same raw clip treated five ways (cinematic, hype, kinetic type, retro, before/after), plus a 5-way grid for frame 0 and the loop.
-- Best proof: one raw clip of Shahin's own, edited by him in the five styles.
-- Fallback: the free Mixkit dancer clip and the tracking/grade tools from the 11-28 v3 build (`reels/2026-11-28-reframe/tools/footage_v3.py`).
+**Voice:** Gemini 3.8 Flash TTS, Charon. 2 takes; take 1 kept, sped up 7%, 39.2 s.
+- Take 2 said «بفرستن» instead of «بفرستم».
+- Whisper confirms every sentence of take 1.
+
+**Look:** Shahin's third reference, an Arabic agency ad for "ROAR", rebuilt with the reanimate method.
+- Read frame by frame at 10 fps; the motion spec is in `.reanimate/roar/spec.md` (not committed).
+- What carries over:
+  - warm paper (rgb 229,219,204), deep red, black;
+  - cards on a concrete pedestal, with a receipt printing «EDIT STYLES» and a red starburst;
+  - negative flashes;
+  - three tall cards picked by a black cursor, with a red outline and a pill label;
+  - a flashlight whose red cone reveals thumbnails of earlier @shahcutt reels and «۵۰۰+ پروژه‌ی ادیت»;
+  - text-only blur-ins with kashida;
+  - a camera flying along a hand-drawn line from one red tile to the next (black starburst on each), with each style card sliding up and its ingredient chips on dotted lines;
+  - result cards (raw vs edited, with a check);
+  - a grey folder «تنظیمات / هر ۵ سبک» with a «توی دایرکت» stamp;
+  - a typed ending and the @SHAHCUTT wordmark.
+- Move timings were measured on the reference's frame-difference curves and matched:
+  - word blur-in 0.1 s;
+  - card slide-up: a one-frame jump, then a 0.3 s expo settle;
+  - camera swipe 0.3 s;
+  - negative flash 0.1–0.13 s;
+  - fan-out and starburst settle 0.6 s;
+  - the camera keeps drifting slowly between swipes.
+
+**Footage:**
+- One raw clip in five edits: the free Mixkit breakdance clip 452 (Mixkit Stock Video Free License).
+- Graded and cut by `tools/styles_footage.py`: cinematic, hype, kinetic type, retro, before/after.
+- The tracked reframe comes from the 11-28 build.
+- The thumbnails are frames of earlier @shahcutt reels.
+
+**Why no AI images or Veo:**
+- The Gemini key's free tier has no image quota and no Veo.
+- Shahin's Google AI Pro plan covers the Gemini app and Flow, not the API.
+- This cloud session cannot reach his Chrome.
+- Generated plates can replace the cards' photos later.
+
+**Build:**
+- `python3 tools/prep_styles.py`
+- `python3 tools/styles_footage.py`
+- `python3 build_styles.py assets/vo/final.wav vo_words.json`
 
 ## Pattern and sources (Volume measured 2026-11-28; Virlo 2026-11-29; Later 2026-11-27; InMagic 2026-11-23)
 
@@ -80,4 +119,4 @@ Shahin should check the menu names in his own Premiere version before the DM goe
 شاهین | @shahcutt
 
 ## Publishing
-Not built, not published.
+Not published. That needs Shahin's approval of this exact video and caption.

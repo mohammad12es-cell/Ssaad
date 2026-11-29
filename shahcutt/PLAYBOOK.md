@@ -31,6 +31,25 @@ Call something a pattern only when it appears in 2+ niches or 2+ independent sou
 
 ## 2. Cross-niche patterns this week (update every day; newest first)
 
+**Update 2026-11-29** (Volume, all 7 niches «Measured November 28»; Virlo 11-29; Later 11-27; InMagic 11-23; SocialBee timed out):
+- **New P13: «one item, many ways».**
+  - Fashion «One hero piece, many outfits fast» (12 accounts, 9x; formula «1 [item], [number] ways»).
+  - Fitness «One move. [N] muscles worked», a labelled overlay (15, 6x).
+  - Later «5 stages of being…» and «Outfit transition» support it.
+  - For Shahin: one raw clip, five edit styles. Used 2026-11-29 (script only, no voice key).
+- **P1 result first has spread.**
+  - Beauty #1 «finished look first, then step one» (34, 12x); #2 (22, 11x); #3 (13, 15x).
+  - Fitness #1 «before-and-after flash in the first seconds» (16, 13x).
+  - Tech #1 is unchanged (9, 28x).
+- **Other changes this week:**
+  - Business #1, P12 hidden button walkthrough, rose to 53x (10 accounts); @sarahsaiditofficial 6192x.
+  - Tech «default setting is secretly spying on you» (6, 19x) and «scary AI update, then a quick fix» (7, 11x): one niche only, not yet a pattern. An editor's version: «this phone setting is ruining your videos».
+  - Health «open on a bizarre viral clip, then explain» (13, 17x); travel «first look at a brand-new spot» (11, 12x); fashion «hold the whole haul pile first» (15, 9x).
+- **Virlo (TikTok) 11-29:**
+  - Fresh: «Teacher don't be angry» (223, new), «Who's that? soft launch» (181), «I wish for straight teeth» (156).
+  - Cooling: «My moon my man» (523, −35%) and «In this town everybody…» (459, +14%, peaking).
+- **Later 11-27:** «My coffee sounded weird this morning» (Last Christmas) and the candle makeup transformation.
+
 **Update 2026-11-28** (Volume pages still «Measured November 27», so no new measurement. Virlo was updated on 11-28; Later is still 11-27):
 - P12 «hidden in-app button walkthrough with red arrows» is still business #1 (10 accounts, 44x). Used 2026-11-28 (Premiere Auto Reframe), together with P1 result first (tech #1, 9 accounts, 28x).
 - vidIQ outliers (11-28): @deanwetherstechreviews 3 Premiere features, 2519x; @enriquestories «How To Do This?» CapCut, 39.7x; @lourrutiappt «Why is Canva hiding this!!»; @sofis.designspot «I still do my designs MANUALLY», 17.3x.
@@ -118,10 +137,11 @@ Seasonal (late November): year-recap ("I feel like I haven't done much this year
 - می‌گن [ریلز برای X] جواب نمی‌ده… (P11; 2026-11-27)
 - قبل از پست بعدیت، این دکمه‌ی [Premiere/CapCut] رو بزن… (P12)
 - [کار رایج] رو دستی انجام نده؛ [اپ] یه دکمه داره… (P12 + manual vs automatic; 2026-11-28)
+- یه کلیپ خام، پنج جور ادیت؛ فقط یکیش مال پیج توئه. (P13; 2026-11-29)
 
 ## 5. CTA, caption and DM rules
 
-- Keyword: one short Persian word, new each reel. Used: دیزنی، رونالدو، پیج، هوک، ادیت، پرامپت، صدا، تایپ، رشد.
+- Keyword: one short Persian word, new each reel. Used: دیزنی، رونالدو، پیج، هوک، ادیت، پرامپت، صدا، تایپ، رشد، پریمیر، سبک.
 - Caption: line 1 repeats the hook; 2–4 short lines of value; CTA line with the keyword; 3–6 Persian hashtags (#تدوین #موشن_گرافیک #ریلز #تولید_محتوا #اینستاگرام_مارکتینگ).
 - DM: thank them, deliver the promised gift in the DM itself, one soft line about paid editing, sign «شاهین | @shahcutt».
 - DMs are sent by Shahin or by an Instagram-approved tool (for example ManyChat keyword automation); Claude only writes them.
@@ -155,6 +175,11 @@ Seasonal (late November): year-recap ("I feel like I haven't done much this year
 
 | Date | Source | Hook (first 2 s) | Body device | CTA | Why it worked |
 |---|---|---|---|---|---|
+| 2026-11-29 | Volume fashion #3, @diegosotoo_, 21x (https://www.tiktok.com/@diegosotoo_/video/7704397543987252510) | «1 [item], [N] outfits» | one hero piece, a fast run of outfits | — | P13: one thing, many versions; the range is the show |
+| 2026-11-29 | Volume fitness #2, @homegainlab, 283x (https://www.tiktok.com/@homegainlab/video/7698679886491225358) | «One move. [N] muscles worked.» | labelled diagram over a single move | — | P13: one thing broken into labelled parts |
+| 2026-11-29 | Volume beauty #1, @mariannarozmajzl, 59x (https://www.tiktok.com/@mariannarozmajzl/video/7697336488022805790) | finished look first | then bare-face step one | — | P1 now leads beauty, fitness and tech |
+| 2026-11-29 | Volume business #1, @sarahsaiditofficial, 6192x (https://www.tiktok.com/@sarahsaiditofficial/video/7699620296902462733) | «Don't post until you use this new feature» | hidden button, red arrows | — | P12, now 53x across 10 accounts |
+| 2026-11-29 | Volume tech #2, @cybersecuritygirl, 171x (https://www.tiktok.com/@cybersecuritygirl/video/7701199870333340941) | «Your [device] is always [scary action]» | the setting, then how to turn it off | — | fear plus a 10-second fix; one niche only |
 | 2026-11-28 | vidIQ outlier, @deanwetherstechreviews, 2519x (https://www.tiktok.com/@deanwetherstechreviews/video/7706608499500846367) | 3 Premiere Pro features | each feature walked through on screen | — | P12, same app as Shahin |
 | 2026-11-28 | vidIQ outlier, @enriquestories, 39.7x, 4.6M views (https://www.instagram.com/reel/Df7kFJDIENM) | «How To Do This?» | CapCut feature, every tap shown | — | P12 + result first |
 | 2026-11-28 | vidIQ outlier, @sofis.designspot, 17.3x (https://www.instagram.com/reel/DfsOwaEpsod) | «I still do my designs MANUALLY» | manual vs automatic | — | the viewer recognises their own slow habit |

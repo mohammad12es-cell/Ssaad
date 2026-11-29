@@ -1,0 +1,41 @@
+{
+  "title": "@shahcutt · یه کلیپ خام، پنج جور ادیت",
+  "voice": {
+    "voiceName": "Charon",
+    "style": "Read the following text aloud in natural, conversational Tehrani Persian (Farsi), as a confident young Iranian video editor showing off his range to a friend. The first sentence is a playful challenge. Give «یک»، «دو»، «سه»، «چهار» and «و پنج» a crisp countdown rhythm, and slow down a touch on «و پنج». Fast, energetic Reels pace with only very short pauses (never long silences). Never read punctuation marks or guillemets aloud. Pronounce every word exactly as written; the verb in the call to action is «بفرستم» in the first person, ending with a clear M sound (I will send you), never «بفرستن»."
+  },
+  "tail": 2.2,
+  "segments": [
+    {"id": "s1", "text": "یه کلیپ خام، پنج جور ادیت؛ فقط یکیش مال پیج توئه.",
+     "captions": ["یه [کلیپ خام]،", "[پنج جور] ادیت؛", "فقط یکیش", "مال پیج توئه."]},
+    {"id": "s2", "text": "من بیش از ۵۰۰ تا پروژه ادیت کردم؛ سبک ادیت رو برند تعیین می‌کنه، نه سلیقه.",
+     "tts": "من بیش از پونصد تا پروژه ادیت کردم؛ سبک ادیت رو برند تعیین می‌کنه، نه سلیقه.",
+     "captions": ["من بیش از [۵۰۰ تا] پروژه", "ادیت کردم؛", "سبک ادیت رو [برند] تعیین می‌کنه،", "نه سلیقه."]},
+    {"id": "s3", "text": "یک: سینمایی. نوار سیاه، رنگ گرم و سرد، اسلوموشن. برای برند لوکس.",
+     "captions": ["یک: [سینمایی].", "نوار سیاه، رنگ گرم و سرد،", "اسلوموشن.", "برای برند [لوکس]."]},
+    {"id": "s4", "text": "دو: پرانرژی. کات روی هر بیت، زوم روی ضرب. برای ورزش و رستوران.",
+     "captions": ["دو: [پرانرژی].", "کات روی هر بیت،", "زوم روی ضرب.", "برای [ورزش] و [رستوران]."]},
+    {"id": "s5", "text": "سه: تایپوگرافی. هر کلمه همون لحظه‌ای که گفته می‌شه میاد. برای آموزش و پادکست.",
+     "captions": ["سه: [تایپوگرافی].", "هر کلمه همون لحظه‌ای", "که گفته می‌شه میاد.", "برای [آموزش] و [پادکست]."]},
+    {"id": "s6", "text": "چهار: رترو. گرین، لرزش رنگ، تاریخ گوشه‌ی تصویر. برای کافه و مد.",
+     "captions": ["چهار: [رترو].", "گرین، لرزش رنگ،", "تاریخ گوشه‌ی تصویر.", "برای [کافه] و [مد]."]},
+    {"id": "s7", "text": "و پنج: قبل و بعد. خام کنار ادیت‌شده؛ برای وقتی که می‌خوای کار خودت رو بفروشی.",
+     "captions": ["و پنج: [قبل و بعد].", "خام کنار ادیت‌شده؛", "برای وقتی که می‌خوای", "[کار خودت] رو بفروشی."]},
+    {"id": "s8", "text": "کلمه‌ی «سبک» رو کامنت کن تا تنظیمات هر پنج سبک رو برات بفرستم.",
+     "captions": ["کلمه‌ی [«سبک»] رو کامنت کن", "تا تنظیمات [هر پنج سبک] رو", "برات بفرستم."]},
+    {"id": "s9", "text": "حالا برگرد اول و بگو کدومش مال پیج توئه.",
+     "captions": ["حالا برگرد اول", "و بگو [کدومش]", "مال پیج توئه."]}
+  ],
+  "beats": [
+    {"at": "s1:یه", "kind": "style", "style": "grid", "lines": ["۱ کلیپ خام", "[۵ جور] ادیت"], "note": "frame 0: the same raw clip in a 5-way grid (all five finished styles playing), the hook text over it"},
+    {"at": "s2:من", "kind": "stat", "n": 500, "suffix": "+", "label": "پروژه‌ی ادیت، توی ۳ استودیو"},
+    {"at": "s2:سبک", "kind": "text", "lines": ["سبک رو [برند] تعیین می‌کنه", "نه سلیقه"]},
+    {"at": "s3:یک:", "kind": "style", "style": "cinematic", "n": 1, "label": "سینمایی", "chips": ["نوار سیاه ۲.۳۹", "گرم و سرد", "اسلوموشن"], "for": "برند لوکس"},
+    {"at": "s4:دو:", "kind": "style", "style": "hype", "n": 2, "label": "پرانرژی", "chips": ["کات روی بیت", "زوم روی ضرب", "ووش"], "for": "ورزش و رستوران"},
+    {"at": "s5:سه:", "kind": "style", "style": "kinetic", "n": 3, "label": "تایپوگرافی", "chips": ["کلمه‌به‌کلمه", "فونت درشت", "هم‌زمان با صدا"], "for": "آموزش و پادکست"},
+    {"at": "s6:چهار:", "kind": "style", "style": "retro", "n": 4, "label": "رترو", "chips": ["گرین", "لرزش رنگ", "تاریخ VHS"], "for": "کافه و مد"},
+    {"at": "s7:و", "kind": "style", "style": "beforeafter", "n": 5, "label": "قبل و بعد", "chips": ["خام", "کنار", "ادیت‌شده"], "for": "فروش کار خودت"},
+    {"at": "s8:کلمه‌ی", "kind": "cta", "lines": ["تنظیمات [هر ۵ سبک]", "توی دایرکت"], "word": "سبک", "word_at": "s8:«سبک»"},
+    {"at": "s9:حالا", "kind": "style", "style": "grid", "lines": ["کدومش", "[مال پیج توئه]؟"]}
+  ]
+}

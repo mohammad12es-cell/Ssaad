@@ -37,6 +37,10 @@ Call something a pattern only when it appears in 2+ niches or 2+ independent sou
   - Manual vs automatic is a strong hook angle for tool walkthroughs.
 - Virlo top 5 are meme/sound templates («My moon my man» couple montage, 579 creators; «In this town everybody goes out partying except me», 565, +209%; «In this town everyone plays GTA 6 except me», 201, new; GTA 6 loading-screen intro, 222).
   - «In this town everyone ___ except me» is a P5-style meme frame that fits editors: «in this town everyone crops by hand except me».
+- Shahin's second reference (2026-11-29), «Raw to reel-ready»: a reusable editor-promo frame. Built for the 11-28 reel as v3 (`reels/2026-11-28-reframe/build_v3.py`).
+  - The layout: قبل card (raw) behind the بعد card (the edit), gold title, pills joined by a gold line, and a comment card on screen the whole time.
+  - It suits any reel where the edit itself is the proof.
+  - Real footage beats 3D stand-ins. Free Mixkit clips work; `tools/footage_v3.py` tracks the subject and builds the auto-reframed crop.
 
 **Update 2026-11-27** (Volume, all 7 niches measured 2026-11-27; Later 11-27, SocialBee 11-26, InMagic 11-23, Virlo 11-27):
 - **New P11: «quote the doubter / the audience's own line, then proof».**

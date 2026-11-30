@@ -1,6 +1,6 @@
 # 2026-11-28 reel, v2 with a new hook and new sound («این ویدیو افقی بود؛ ولی عمودیش رو من نساختم»)
 
-**Video:** `output/shahcutt-2026-11-28-reframe-hook2.mp4` (39.8 s, 1080×1920). Cover: frame 0, `output/shahcutt-2026-11-28-reframe-hook2-cover.png`.
+**Video:** `output/shahcutt-2026-11-28-reframe-hook2.mp4` (39.8 s, 1080×1920). Cover: frame 0 with the hook text moved down 190 px (`.hk` top 150 → 340 px), so the text and the 16:9 card sit inside the 4:5 and 3:4 grid crops: `output/shahcutt-2026-11-28-reframe-hook2-cover.png`. The video itself is unchanged.
 - Same as v2 (`../2026-11-28-reframe`, the light ice-blue look): same scenes, motion and voice from the second sentence on. Shahin asked to keep the motion style and change only the hook, the music and the sound effects.
 - **New hook (P1 result first plus curiosity):** «این ویدیو افقی بود؛ ولی عمودیش رو من نساختم.»
   - On screen: «این ویدیو [افقی] بود؛» / «عمودیش» in ice-blue 3D / «رو من نساختم!».

@@ -31,6 +31,25 @@ Call something a pattern only when it appears in 2+ niches or 2+ independent sou
 
 ## 2. Cross-niche patterns this week (update every day; newest first)
 
+**Update 2026-11-30** (Volume, all 7 niches «Measured November 29»; Virlo and InMagic 11-30; Later 11-27; SocialBee 11-26):
+- **New P14: «advice tied to an upcoming calendar date».**
+  - Health #3, new: 14 accounts, 9x. Hook «[Event] is [timeframe] away. Here's what to do before it.»
+  - InMagic (11-30) and Later are full of date-led formats: «Dear Santa», the switch to Christmas, then and now, «I haven't done much this year».
+  - For Shahin: Yalda (21 Dec) is three weeks away. Used 2026-11-30.
+- Business #2 «exact word-for-word script» is up to 29x (8 accounts); #1 P12 is down to 44x.
+- Fashion «one hero piece, many outfits» (P13) moved up to #2.
+- Fitness has a new #3, «physique proof first, then the routine» (13, 8x).
+- Travel's top two are now both «hold the place name back».
+- **Virlo (11-30):**
+  - «My moon my man» is back up (679, +18%).
+  - «Who's that? soft launch» 281 (new).
+  - «We felt the mog across the gym» +1200%.
+  - «half-face childhood vs now AI» (new).
+- **InMagic new this week:**
+  - «the chore ballet»: a task in slow, graceful moves with a deadpan caption.
+  - «the GTA mission edit»: everyday tasks as a game mission, «mission passed». It fits editors.
+- **SocialBee (11-26):** «When life gives you…» carousel, «These can coexist», «Major cheat code in life:» (one tip).
+
 **Update 2026-11-29** (Volume, all 7 niches «Measured November 28»; Virlo 11-29; Later 11-27; InMagic 11-23; SocialBee timed out):
 - **New P13: «one item, many ways».**
   - Fashion «One hero piece, many outfits fast» (12 accounts, 9x; formula «1 [item], [number] ways»).
@@ -138,10 +157,11 @@ Seasonal (late November): year-recap ("I feel like I haven't done much this year
 - قبل از پست بعدیت، این دکمه‌ی [Premiere/CapCut] رو بزن… (P12)
 - [کار رایج] رو دستی انجام نده؛ [اپ] یه دکمه داره… (P12 + manual vs automatic; 2026-11-28)
 - یه کلیپ خام، پنج جور ادیت؛ فقط یکیش مال پیج توئه. (P13; 2026-11-29)
+- [مناسبت] دقیقاً [N] هفته دیگه‌ست؛ از همین امروز این [۳ تا] رو بساز. (P14; 2026-11-30)
 
 ## 5. CTA, caption and DM rules
 
-- Keyword: one short Persian word, new each reel. Used: دیزنی، رونالدو، پیج، هوک، ادیت، پرامپت، صدا، تایپ، رشد، پریمیر، سبک.
+- Keyword: one short Persian word, new each reel. Used: دیزنی، رونالدو، پیج، هوک، ادیت، پرامپت، صدا، تایپ، رشد، پریمیر، سبک، یلدا.
 - Caption: line 1 repeats the hook; 2–4 short lines of value; CTA line with the keyword; 3–6 Persian hashtags (#تدوین #موشن_گرافیک #ریلز #تولید_محتوا #اینستاگرام_مارکتینگ).
 - DM: thank them, deliver the promised gift in the DM itself, one soft line about paid editing, sign «شاهین | @shahcutt».
 - DMs are sent by Shahin or by an Instagram-approved tool (for example ManyChat keyword automation); Claude only writes them.
@@ -175,6 +195,9 @@ Seasonal (late November): year-recap ("I feel like I haven't done much this year
 
 | Date | Source | Hook (first 2 s) | Body device | CTA | Why it worked |
 |---|---|---|---|---|---|
+| 2026-11-30 | Volume health #3, @aprilstudies, 95x (https://www.tiktok.com/@aprilstudies/video/7711165896017956109) | «[event] is [time] away» | what to do before the date | — | P14: a deadline makes the advice urgent |
+| 2026-11-30 | Volume health #3, @thecountertruth, 87x (https://www.tiktok.com/@thecountertruth/video/7709305822102162702) | «[event] is [time] away» | checklist before the date | — | P14 |
+| 2026-11-30 | Volume business #2, @daniel_priestley, 81x (https://www.tiktok.com/@daniel_priestley/video/7702089441929612577) | «When [situation], say exactly: …» | word-for-word line | — | P3, now 29x |
 | 2026-11-29 | Volume fashion #3, @diegosotoo_, 21x (https://www.tiktok.com/@diegosotoo_/video/7704397543987252510) | «1 [item], [N] outfits» | one hero piece, a fast run of outfits | — | P13: one thing, many versions; the range is the show |
 | 2026-11-29 | Volume fitness #2, @homegainlab, 283x (https://www.tiktok.com/@homegainlab/video/7698679886491225358) | «One move. [N] muscles worked.» | labelled diagram over a single move | — | P13: one thing broken into labelled parts |
 | 2026-11-29 | Volume beauty #1, @mariannarozmajzl, 59x (https://www.tiktok.com/@mariannarozmajzl/video/7697336488022805790) | finished look first | then bare-face step one | — | P1 now leads beauty, fitness and tech |

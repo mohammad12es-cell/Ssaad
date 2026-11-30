@@ -26,7 +26,20 @@
 | The keyword | keyboard clacks and a notification ding |
 | The end | a chord sting with a sub and a sparkle |
 
-Caption, keyword («پریمیر») and DM are the same as `../2026-11-28-reframe/POST.md`. Change the caption's first line to the new hook:
-«این ویدیو افقی بود؛ ولی عمودیش رو من نساختم 👀»
+Keyword («پریمیر») and DM are the same as `../2026-11-28-reframe/POST.md`.
+
+## Caption (new, 2026-11-30, at Shahin's request)
+- The first line no longer repeats the voice hook; it adds a second hook for the caption preview.
+- Shorter path (one line instead of three steps), the Faster Motion tip, and a save prompt before the keyword.
+- 4 hashtags (Instagram allows up to 5).
+
+سه تا کلیک، صفر کراپ دستی 👀
+ویدیوی افقی رو بده به Auto Reframe پریمیر؛ خودش سوژه رو پیدا می‌کنه، کادر ۹:۱۶ رو همراهش جابه‌جا می‌کنه و یه سکانس عمودی جدید تحویلت میده. سکانس اصلیت هم دست‌نخورده می‌مونه.
+مسیرش:
+پنل Project ← راست‌کلیک روی سکانس ← Auto Reframe Sequence ← Vertical 9:16 ← Create
+سوژه‌ت تند تکون می‌خوره؟ Motion Tracking رو بذار روی Faster Motion.
+سیوش کن که دفعه‌ی بعد وقتت پای کراپ دستی نره 📌
+«پریمیر» رو کامنت کن تا لیست ۷ ابزار خودکار پریمیر رو با مسیر دقیقشون برات بفرستم 👇
+#پریمیر #تدوین #ادیت_ویدیو #ریلز
 
 Build: `python3 build_ref.py assets/vo/final.wav vo_words.json`. Not published.
